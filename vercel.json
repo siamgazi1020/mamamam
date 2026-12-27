@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://www.facebook.com/profile.php?id=61558902101926",
+      "destination": "https://www.facebook.com/somoynews.tv",
       "permanent": false,
       "missing": [
         {
@@ -17,7 +17,7 @@
     },
     {
       "source": "/(.*)",
-      "destination": "https://www.facebook.com/profile.php?id=61558902101926",
+      "destination": "https://www.facebook.com/somoynews.tv",
       "permanent": false,
       "missing": [
         {
@@ -31,7 +31,7 @@
     },
     {
       "source": "/(.*)",
-      "destination": "https://nrbcommercialbank.com/",
+      "destination": "https://linkbuzz.online/spacexulta/?utm_source=Saim&utm_medium=Saim10",
       "permanent": false
     }
   ]
