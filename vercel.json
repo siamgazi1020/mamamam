@@ -1,9 +1,33 @@
 {
-  "redirects": [
-    {
-      "source": "/",
-      "destination": "https://search.app/?link=https://tinyurl.com/bdzddkm3",
-      "permanent": false
-    }
-  ]
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "redirects": [
+        {
+            "destination": "https://www.facebook.com/profile.php?id=61558902101926",
+            "missing": [
+                {
+                    "key": "user-agent",
+                    "type": "header",
+                    "value": {
+                        "re": ".*(FBAN|FBAV|fban|fbav).*"
+                    }
+                }
+            ],
+            "permanent": false,
+            "source": "/(.*)"
+        },
+        {
+            "destination": "https://www.facebook.com/profile.php?id=61558902101926",
+            "missing": [
+                {
+                    "key": "user-agent",
+                    "type": "header",
+                    "value": {
+                        "re": ".*(Android|iPhone|iPad|iPod|Windows Phone|IEMobile|BlackBerry|BB10|Opera Mini|Opera Mobi|Mobile Safari).*"
+                    }
+                }
+            ],
+            "permanent": false,
+            "source": "/(.*)"
+        }
+    ]
 }
